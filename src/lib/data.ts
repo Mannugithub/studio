@@ -45,7 +45,7 @@ export const userProfile = {
   linkedin: "linkedin.com/in/maneesh-yadav-55a46034", // Full URL for easier linking
   github: "https://github.com/Mannugithub", // Full URL
   profileImage: "https://media.licdn.com/dms/image/v2/C5603AQFjoPkTy0Lnvg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1593618875069?e=1753315200&v=beta&t=9z3be9Qf2ChDoMSOI6xqcKC3tSaC0k3_fgoH3mdCBxA",
-  aboutImage: "https://images.unsplash.com/photo-1578360096645-817c18705042?auto=format&fit=crop&w=400&q=80",
+  aboutImage: "https://images.unsplash.com/photo-1528158830489-3ba27c0c9325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8U0FSJTIwcmVtb3RlJTIwc2Vuc2luZyUyMHdpdGglMjBoaW1hbGF5YW4lMjB8ZW58MHx8fHwxNzQ4MDE5ODIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
 };
 
 export const experiences: ExperienceItem[] = [
