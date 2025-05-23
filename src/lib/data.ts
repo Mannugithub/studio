@@ -140,7 +140,7 @@ export const skills: SkillItem[] = [
   { id: 'skill1', name: 'ArcGIS Desktop/Arcgis Pro', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
   { id: 'skill2', name: 'QGIS', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
   { id: 'skill3', name: 'Erdas Imagine', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 90 },
-  { id: 'skill4', name: 'Python (Pandas/Geopandas, Rasterio, Shaply)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
+  { id: 'skill4', name: 'Python (Pandas/Geopandas, Rasterio, Shapely)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
   { id: 'skill5', name: 'SQL & NoSQL (PostgreSQL, MongoDB)', icon: React.createElement(Database, { className: "h-8 w-8 text-primary" }), level: 70 },
   { id: 'skill6', name: 'Google Earth Engine (TensorFlow, PyTorch)', icon: React.createElement(Brain, { className: "h-8 w-8 text-primary" }), level: 90 },
   { id: 'skill7', name: 'PostGIS, Geoserver', icon: React.createElement(Palette, { className: "h-8 w-8 text-primary" }), level: 70 },
