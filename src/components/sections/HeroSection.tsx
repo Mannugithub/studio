@@ -24,7 +24,7 @@ export function HeroSection() {
           Maneesh Yadav
         </h1>
         <p className="mt-4 max-w-md mx-auto text-lg text-foreground sm:text-xl md:mt-6 md:max-w-3xl md:text-2xl">
-          {userProfile.title}
+          Geospatial Developer & AI Enthusiast
         </p>
         <div className="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
           <Button asChild size="lg" className="shadow-md hover:shadow-lg transition-shadow w-full sm:w-auto">

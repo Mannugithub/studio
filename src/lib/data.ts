@@ -38,7 +38,7 @@ export interface ProjectItem {
 
 export const userProfile = {
   name: "Maneesh Yadav",
-  title: "Full Stack Developer & AI Enthusiast",
+  title: "Geospatial Developer & AI Enthusiast",
   bio: "Passionate and innovative Full Stack Developer with a keen interest in leveraging AI to build impactful solutions. Proven ability to design, develop, and deploy web applications using modern technologies. Adept at problem-solving and collaborating in fast-paced environments. I'm driven by creating software that not only functions flawlessly but also provides a delightful user experience.",
   email: "alex.johnson@example.com",
   phone: "+1 (555) 123-4567",
