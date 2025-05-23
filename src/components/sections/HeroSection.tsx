@@ -21,7 +21,7 @@ export function HeroSection() {
           />
         </div>
         <h1 className="text-4xl font-extrabold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
-          {userProfile.name}
+          Maneesh Yadav
         </h1>
         <p className="mt-4 max-w-md mx-auto text-lg text-foreground sm:text-xl md:mt-6 md:max-w-3xl md:text-2xl">
           {userProfile.title}
