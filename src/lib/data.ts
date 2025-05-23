@@ -1,3 +1,4 @@
+
 import React, { type ReactNode } from 'react';
 import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, TreePine } from 'lucide-react';
 
@@ -129,7 +130,7 @@ export const educations: EducationItem[] = [
   {
     id: 'edu2',
     institution: 'RGPV Bhopal',
-    degree: 'B.E. in Computer Science & Engineering (CSE)',
+    degree: 'B. Engg. in Computer Science & Engineering (CSE)',
     period: '2006 - 2010',
     description: 'Just Enjoying and Lot of Backlogs'
   },
@@ -177,3 +178,4 @@ export const projects: ProjectItem[] = [
     repoLink: '#',
   },
 ];
+
