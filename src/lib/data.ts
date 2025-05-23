@@ -160,7 +160,7 @@ export const projects: ProjectItem[] = [
   },
   {
     id: 'proj2',
-    title: 'WEBGIS Portal Development for Assam Agroforestry Assessment (developing Phase)',
+    title: 'WEBGIS Portal Development for Assam Agroforestry Assessment (In Developing Phase)',
     description: 'A web-based collaborative text editor similar to Google Docs, built with WebSockets, CRDTs for conflict resolution, and a microservices architecture.',
     imageUrl: 'https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxNYXAlMjBQb3J0YWx8ZW58MHx8fHwxNzQ4MDIxMjIyfDA&ixlib=rb-4.1.0&q=80&w=1080',
     dataAiHint: 'map portal',
@@ -178,5 +178,6 @@ export const projects: ProjectItem[] = [
     repoLink: '#',
   },
 ];
+
 
 
