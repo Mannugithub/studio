@@ -151,7 +151,7 @@ export const projects: ProjectItem[] = [
     id: 'proj1',
     title: 'Multispectral Remote Sensing Analysis (GEE)',
     description: 'Leveraged Google Earth Engine to process and analyze multispectral remote sensing imagery for environmental monitoring. Developed scripts for time-series analysis, land cover classification, and vegetation index calculation. Demonstrated proficiency in GEE Python API and JavaScript for custom algorithm development.',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxHb29nbGUlMjBlYXJ0aCUyMGVuZ2luZSUyMGNvZGV8ZW58MHx8fHwxNzQ4MDE5OTExfDA&ixlib=rb-4.1.0&q=80&w=1080',
     dataAiHint: 'satellite GEE',
     tags: ['Remote Sensing', 'Google Earth Engine', 'Python API', 'JavaScript', 'Geospatial AI'],
     liveLink: '#',
