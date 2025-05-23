@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -83,10 +84,12 @@ export default {
   					height: '0'
   				}
   			}
+  			// Default 'spin' keyframes are provided by Tailwind, so no need to redefine here
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+  			'spin-slow': 'spin 20s linear infinite', // Added slow spin animation
   		}
   	}
   },
