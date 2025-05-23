@@ -44,7 +44,7 @@ export const userProfile = {
   phone: "+1 (555) 123-4567",
   linkedin: "https://www.linkedin.com/in/alexjohnson", // Full URL for easier linking
   github: "https://github.com/alexjohnson", // Full URL
-  profileImage: "https://placehold.co/150x150.png",
+  profileImage: "https://images.unsplash.com/photo-1516614379323-3fc1b4061247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOHx8Z2VuZXJhdGUlMjB0cmVlJTIwd2l0aCUyMHNpbmdsZSUyMGxlYXZlc3xlbnwwfHx8fDE3NDc5OTgyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
   aboutImage: "https://placehold.co/400x500.png",
 };
 
