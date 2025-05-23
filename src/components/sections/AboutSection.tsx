@@ -15,7 +15,7 @@ export function AboutSection() {
               alt={`${userProfile.name} - About`}
               width={400}
               height={500}
-              data-ai-hint="person working office"
+              data-ai-hint="himalayas satellite"
               className="object-cover w-full h-full min-h-[300px] md:min-h-[500px]"
             />
           </div>

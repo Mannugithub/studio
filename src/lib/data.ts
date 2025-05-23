@@ -39,34 +39,74 @@ export interface ProjectItem {
 export const userProfile = {
   name: "Maneesh Yadav",
   title: "Geospatial Developer & AI Enthusiast",
-  bio: "Passionate and innovative Full Stack Developer with a keen interest in leveraging AI to build impactful solutions. Proven ability to design, develop, and deploy web applications using modern technologies. Adept at problem-solving and collaborating in fast-paced environments. I'm driven by creating software that not only functions flawlessly but also provides a delightful user experience.",
-  email: "alex.johnson@example.com",
-  phone: "+1 (555) 123-4567",
-  linkedin: "https://www.linkedin.com/in/alexjohnson", // Full URL for easier linking
-  github: "https://github.com/alexjohnson", // Full URL
+  bio: "Passionate and innovative Geospatial Specialist with a strong interest in leveraging AI to develop impactful solutions. Skilled in spatial analysis, remote sensing, and GIS technologies, with experience applying AI to geospatial data. Adept at problem-solving and collaborating in fast-paced environments. Driven by a mission to create intelligent, data-driven solutions that enhance decision-making and improve user experiences.",
+  email: "yadavsd480@gmail.com",
+  phone: "+91-8770485862",
+  linkedin: "linkedin.com/in/maneesh-yadav-55a46034", // Full URL for easier linking
+  github: "https://github.com/Mannugithub", // Full URL
   profileImage: "https://media.licdn.com/dms/image/v2/C5603AQFjoPkTy0Lnvg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1593618875069?e=1753315200&v=beta&t=9z3be9Qf2ChDoMSOI6xqcKC3tSaC0k3_fgoH3mdCBxA",
-  aboutImage: "https://placehold.co/400x500.png",
+  aboutImage: "https://images.unsplash.com/photo-1578360096645-817c18705042?auto=format&fit=crop&w=400&q=80",
 };
 
 export const experiences: ExperienceItem[] = [
   {
     id: 'exp1',
-    role: 'Senior Software Engineer',
-    company: 'Tech Solutions Inc.',
-    period: 'Jan 2021 - Present',
+    role: 'Project Associate - Geospatial Expert',
+    company: 'ICAR-Central Agroforestry Research Institute',
+    period: 'Mar 2022 - Present',
     description: [
-      'Led a team of 5 developers in designing and implementing scalable web applications using Agile methodologies.',
-      'Developed new features using React, Node.js, and TypeScript, improving user engagement by 20% and system performance by 15%.',
-      'Integrated third-party APIs and machine learning models for personalized user experiences and predictive analytics.',
-      'Mentored junior developers, fostering a culture of continuous learning and growth within the team.'
-    ],
+      'Senior Research Fellow in Indian Council of Agriculture Research(ICAR)-Indian Institute of Soil and Water Conservation(IISWC) from 29 Aug 2015 to 22 March 2017 PROJECT:- Climate Change Study on Narmada Basin Using ArcGIS, ArcSWAT,Erdas Imagine, etc.',
+      'Project Fellow in Haryana Space Application Center for study of waterlogging and flash flood zone of Gurugram, Haryana . (from Mar 2017 to Sep 2017).',
+      'Senior Research Fellow in Indian Council of Agriculture Research (ICAR)- Central Agroforestry(IISWC) from 29 Aug 2015 to 22 March 2017 Assessment of agroforestry for using OBIA based feature extraction under NICRA Project.',
+      'GIS Consultant in World Agroforestry Center from Aug-2020 to Feb 2022 Assessment of agroforestry for using Machine Learning and Geospatial approach',
+      'Project Associate (NMSHE project) in ICAR- Central Agroforestry Research Institute (CAFRI) from Mar 2022 to Present.'
+      ],
     logo: React.createElement(Briefcase, { className: "h-8 w-8 text-primary" })
   },
   {
     id: 'exp2',
-    role: 'Software Developer',
-    company: 'Innovatech Ltd.',
-    period: 'Jun 2018 - Dec 2020',
+    role: 'GIS Consultant',
+    company: 'CIFOR-ICRAF (World Agroforestry Center)',
+    period: 'Jun 2020 - Feb 2022',
+    description: [
+      'Contributed to the full lifecycle development of a SaaS platform using Angular, Python (Django), and PostgreSQL.',
+      'Collaborated with cross-functional teams (product, QA, design) to deliver high-quality software products on schedule.',
+      'Participated actively in code reviews, sprint planning, and agile development processes, ensuring code quality and maintainability.',
+      'Implemented RESTful APIs and optimized database queries, resulting in a 25% reduction in API response times.'
+    ],
+    logo: React.createElement(Briefcase, { className: "h-8 w-8 text-primary" })
+  },
+  {
+    id: 'exp3',
+    role: 'Senior Research Fellow',
+    company: 'ICAR-Central Agroforestry Research Institute',
+    period: 'Sep 2017 - Sep 2019',
+    description: [
+      'Contributed to the full lifecycle development of a SaaS platform using Angular, Python (Django), and PostgreSQL.',
+      'Collaborated with cross-functional teams (product, QA, design) to deliver high-quality software products on schedule.',
+      'Participated actively in code reviews, sprint planning, and agile development processes, ensuring code quality and maintainability.',
+      'Implemented RESTful APIs and optimized database queries, resulting in a 25% reduction in API response times.'
+    ],
+    logo: React.createElement(Briefcase, { className: "h-8 w-8 text-primary" })
+  },
+  {
+    id: 'exp4',
+    role: 'Project Fellow',
+    company: 'Haryana Space Application Center (HARSAC), Gurugram',
+    period: 'Mar 2017 - Sep 2017',
+    description: [
+      'Contributed to the full lifecycle development of a SaaS platform using Angular, Python (Django), and PostgreSQL.',
+      'Collaborated with cross-functional teams (product, QA, design) to deliver high-quality software products on schedule.',
+      'Participated actively in code reviews, sprint planning, and agile development processes, ensuring code quality and maintainability.',
+      'Implemented RESTful APIs and optimized database queries, resulting in a 25% reduction in API response times.'
+    ],
+    logo: React.createElement(Briefcase, { className: "h-8 w-8 text-primary" })
+  },
+  {
+    id: 'exp5',
+    role: 'Senior Research Fellow',
+    company: 'ICAR-Indian Institute of Soil & Water ConservationCentral Agroforestry Research Institute',
+    period: 'Aug 2015 - Mar 2017',
     description: [
       'Contributed to the full lifecycle development of a SaaS platform using Angular, Python (Django), and PostgreSQL.',
       'Collaborated with cross-functional teams (product, QA, design) to deliver high-quality software products on schedule.',
@@ -78,31 +118,32 @@ export const experiences: ExperienceItem[] = [
 ];
 
 export const educations: EducationItem[] = [
+  
   {
     id: 'edu1',
-    institution: 'State University',
-    degree: 'M.S. in Computer Science',
-    period: '2016 - 2018',
-    description: 'Specialized in Machine Learning and Software Engineering. Thesis on "Natural Language Processing for Automated Code Generation", achieving a novel accuracy benchmark.'
+    institution: 'Jiwaji University',
+    degree: 'M.Sc. in Remote Sensing & GIS',
+    period: '2012 - 2014', 
+    description: 'Specialized in Geospatial Data Analysis. Thesis on "Analyis of Watershed and Change detection for Sindh River.'
   },
   {
     id: 'edu2',
-    institution: 'City College',
-    degree: 'B.S. in Information Technology',
-    period: '2012 - 2016',
-    description: 'Graduated with Magna Cum Laude honors. President of the University Coding Club and lead organizer for the annual hackathon.'
+    institution: 'RGPV Bhopal',
+    degree: 'B.E. in Computer Science & Engineering (CSE)',
+    period: '2006 - 2010',
+    description: 'Just Enjoying and Lot of Backlogs'
   },
 ];
 
 export const skills: SkillItem[] = [
-  { id: 'skill1', name: 'JavaScript (ES6+)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
-  { id: 'skill2', name: 'React & Next.js', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 90 },
-  { id: 'skill3', name: 'Node.js & Express', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 85 },
-  { id: 'skill4', name: 'Python (Django/Flask)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
-  { id: 'skill5', name: 'SQL & NoSQL (PostgreSQL, MongoDB)', icon: React.createElement(Database, { className: "h-8 w-8 text-primary" }), level: 85 },
-  { id: 'skill6', name: 'AI/ML (TensorFlow, PyTorch)', icon: React.createElement(Brain, { className: "h-8 w-8 text-primary" }), level: 75 },
-  { id: 'skill7', name: 'UI/UX Principles', icon: React.createElement(Palette, { className: "h-8 w-8 text-primary" }), level: 70 },
-  { id: 'skill8', name: 'DevOps (Docker, K8s, CI/CD)', icon: React.createElement(Settings, { className: "h-8 w-8 text-primary" }), level: 70 },
+  { id: 'skill1', name: 'ArcGIS Desktop/Arcgis Pro', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
+  { id: 'skill2', name: 'QGIS', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
+  { id: 'skill3', name: 'Erdas Imagine', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 90 },
+  { id: 'skill4', name: 'Python (Pandas/Geopandas, Rasterio, Shaply)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
+  { id: 'skill5', name: 'SQL & NoSQL (PostgreSQL, MongoDB)', icon: React.createElement(Database, { className: "h-8 w-8 text-primary" }), level: 70 },
+  { id: 'skill6', name: 'Google Earth Engine (TensorFlow, PyTorch)', icon: React.createElement(Brain, { className: "h-8 w-8 text-primary" }), level: 90 },
+  { id: 'skill7', name: 'PostGIS, Geoserver', icon: React.createElement(Palette, { className: "h-8 w-8 text-primary" }), level: 70 },
+  { id: 'skill8', name: 'Openlayers, Geoserver', icon: React.createElement(Settings, { className: "h-8 w-8 text-primary" }), level: 70 },
 ];
 
 export const projects: ProjectItem[] = [
