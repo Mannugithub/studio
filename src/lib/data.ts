@@ -164,17 +164,9 @@ export const projects: ProjectItem[] = [
     description: 'Developing a WebGIS platform for Assam Agroforestry Assessment is a crucial step toward sustainable land management and environmental conservation. This platform aims to integrate geospatial technology with agroforestry data, enabling stakeholders to make informed decisions about land use, biodiversity conservation, and rural development.',
     imageUrl: 'https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxNYXAlMjBQb3J0YWx8ZW58MHx8fHwxNzQ4MDIxMjIyfDA&ixlib=rb-4.1.0&q=80&w=1080',
     dataAiHint: 'map portal',
-    tags: ['Openlayers', 'Python', 'WEBGIS', 'Redis', 'CRDT'],
+    tags: ['Openlayers', 'Geoserver', 'WEBGIS', 'PostGIS', 'PostgreSQL', 'HTML, CSS, JavaSript'],
     liveLink: '#',
     repoLink: '#',
   },
-  {
-    id: 'proj3',
-    title: 'Portfolio Analyzer Bot',
-    description: 'A Telegram bot that analyzes stock portfolios, provides real-time market insights using financial APIs, and offers predictive trend analysis using basic ML models.',
-    imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'finance bot chart',
-    tags: ['Python', 'Telegram API', 'Pandas', 'Scikit-learn', 'Financial APIs'],
-    repoLink: '#',
-  },
+  
 ];

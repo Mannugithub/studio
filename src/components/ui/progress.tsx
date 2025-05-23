@@ -18,8 +18,13 @@ const Progress = React.forwardRef<
     {...props}
   >
     <ProgressPrimitive.Indicator
-      className="h-full w-full flex-1 bg-primary transition-all"
-      style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
+      className="h-full w-full flex-1 transition-all" // bg-primary removed
+      style={{
+        transform: `translateX(-${100 - (value || 0)}%)`,
+        // Added for dashed effect
+        backgroundImage: `repeating-linear-gradient(to right, hsl(var(--primary)) 0px, hsl(var(--primary)) 10px, transparent 10px, transparent 20px)`,
+        backgroundSize: '20px 100%', // Dash pattern: 10px primary color, 10px transparent, repeats every 20px
+      }}
     />
   </ProgressPrimitive.Root>
 ))

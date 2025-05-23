@@ -1,3 +1,4 @@
+
 import { SectionWrapper } from "@/components/SectionWrapper";
 import { skills, type SkillItem } from "@/lib/data";
 import { Card, CardContent } from "@/components/ui/card";
@@ -12,7 +13,7 @@ function SkillCard({ item }: { item: SkillItem }) {
       <h3 className="text-md font-semibold mb-2 text-foreground flex-grow">{item.name}</h3>
       {item.level && (
         <div className="w-full px-2 mt-auto">
-          <Progress value={item.level} className="h-2 bg-primary/20 [&>div]:bg-primary" aria-label={`${item.name} proficiency ${item.level}%`} />
+          <Progress value={item.level} className="h-2 bg-primary/20" aria-label={`${item.name} proficiency ${item.level}%`} />
           {/* <p className="text-xs text-muted-foreground mt-1">{item.level}% proficiency</p> */}
         </div>
       )}
