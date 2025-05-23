@@ -150,7 +150,7 @@ export const skills: SkillItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 'proj1',
-    title: 'Multi-Fusion Remote Sensing data based',
+    title: 'Multi-Fusion Remote Sensing data based Tree Outside Forest , Agroforestry and Tree Species Mapping using ML/DL',
     description: 'Leveraged Google Earth Engine to process and analyze multispectral remote sensing imagery for environmental monitoring. Developed scripts for time-series analysis, land cover classification, and vegetation index calculation. Demonstrated proficiency in GEE Python API and JavaScript for custom algorithm development.',
     imageUrl: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxHb29nbGUlMjBlYXJ0aCUyMGVuZ2luZSUyMGNvZGV8ZW58MHx8fHwxNzQ4MDE5OTExfDA&ixlib=rb-4.1.0&q=80&w=1080',
     dataAiHint: 'satellite GEE',
