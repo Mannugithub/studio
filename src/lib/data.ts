@@ -1,5 +1,5 @@
 import React, { type ReactNode } from 'react';
-import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings } from 'lucide-react';
+import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, TreePine } from 'lucide-react';
 
 export interface ExperienceItem {
   id: string;
@@ -152,7 +152,7 @@ export const projects: ProjectItem[] = [
     title: 'Multispectral Remote Sensing Analysis (GEE)',
     description: 'Leveraged Google Earth Engine to process and analyze multispectral remote sensing imagery for environmental monitoring. Developed scripts for time-series analysis, land cover classification, and vegetation index calculation. Demonstrated proficiency in GEE Python API and JavaScript for custom algorithm development.',
     imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'satellite imagery GEE',
+    dataAiHint: 'satellite GEE',
     tags: ['Remote Sensing', 'Google Earth Engine', 'Python API', 'JavaScript', 'Geospatial AI'],
     liveLink: '#',
     repoLink: '#',
@@ -177,4 +177,3 @@ export const projects: ProjectItem[] = [
     repoLink: '#',
   },
 ];
-
