@@ -149,11 +149,11 @@ export const skills: SkillItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 'proj1',
-    title: 'AI-Powered E-commerce Platform',
-    description: 'A full-stack e-commerce solution with AI-driven product recommendations, personalized shopping experiences, and dynamic pricing models.',
+    title: 'Multispectral Remote Sensing Analysis (GEE)',
+    description: 'Leveraged Google Earth Engine to process and analyze multispectral remote sensing imagery for environmental monitoring. Developed scripts for time-series analysis, land cover classification, and vegetation index calculation. Demonstrated proficiency in GEE Python API and JavaScript for custom algorithm development.',
     imageUrl: 'https://placehold.co/600x400.png',
-    dataAiHint: 'ecommerce technology',
-    tags: ['React', 'Node.js', 'AI/ML', 'MongoDB', 'Stripe API'],
+    dataAiHint: 'satellite imagery GEE',
+    tags: ['Remote Sensing', 'Google Earth Engine', 'Python API', 'JavaScript', 'Geospatial AI'],
     liveLink: '#',
     repoLink: '#',
   },
@@ -177,3 +177,4 @@ export const projects: ProjectItem[] = [
     repoLink: '#',
   },
 ];
+
