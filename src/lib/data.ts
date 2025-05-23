@@ -161,7 +161,7 @@ export const projects: ProjectItem[] = [
   {
     id: 'proj2',
     title: 'WEBGIS Portal Development for Assam Agroforestry Assessment (In Developing Phase)',
-    description: 'Write about developing Assam Agroforestry Webgis Platform',
+    description: 'Developing a WebGIS platform for Assam Agroforestry Assessment is a crucial step toward sustainable land management and environmental conservation. This platform aims to integrate geospatial technology with agroforestry data, enabling stakeholders to make informed decisions about land use, biodiversity conservation, and rural development.',
     imageUrl: 'https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxNYXAlMjBQb3J0YWx8ZW58MHx8fHwxNzQ4MDIxMjIyfDA&ixlib=rb-4.1.0&q=80&w=1080',
     dataAiHint: 'map portal',
     tags: ['Angular', 'Python', 'WebSockets', 'Redis', 'CRDT'],
@@ -178,6 +178,7 @@ export const projects: ProjectItem[] = [
     repoLink: '#',
   },
 ];
+
 
 
 
