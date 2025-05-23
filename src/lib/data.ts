@@ -1,6 +1,6 @@
 
 import React, { type ReactNode } from 'react';
-import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, TreePine } from 'lucide-react';
+import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, Globe } from 'lucide-react';
 
 export interface ExperienceItem {
   id: string;
@@ -137,7 +137,7 @@ export const educations: EducationItem[] = [
 ];
 
 export const skills: SkillItem[] = [
-  { id: 'skill1', name: 'ArcGIS Desktop/Arcgis Pro', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
+  { id: 'skill1', name: 'ArcGIS Desktop/Arcgis Pro', icon: React.createElement(Globe, { className: "h-8 w-8 text-primary" }), level: 95 },
   { id: 'skill2', name: 'QGIS', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
   { id: 'skill3', name: 'Erdas Imagine', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 90 },
   { id: 'skill4', name: 'Python (Pandas/Geopandas, Rasterio, Shapely)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
@@ -170,3 +170,4 @@ export const projects: ProjectItem[] = [
   },
   
 ];
+
