@@ -7,7 +7,7 @@ export interface ExperienceItem {
   company: string;
   period: string;
   description: string[];
-  logo?: ReactNode; 
+  logo?: ReactNode;
 }
 
 export interface EducationItem {
@@ -22,7 +22,7 @@ export interface SkillItem {
   id: string;
   name: string;
   icon: ReactNode;
-  level?: number; 
+  level?: number;
 }
 
 export interface ProjectItem {
@@ -44,7 +44,7 @@ export const userProfile = {
   phone: "+1 (555) 123-4567",
   linkedin: "https://www.linkedin.com/in/alexjohnson", // Full URL for easier linking
   github: "https://github.com/alexjohnson", // Full URL
-  profileImage: "https://images.unsplash.com/photo-1516614379323-3fc1b4061247?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOHx8Z2VuZXJhdGUlMjB0cmVlJTIwd2l0aCUyMHNpbmdsZSUyMGxlYXZlc3xlbnwwfHx8fDE3NDc5OTgyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  profileImage: "https://media.licdn.com/dms/image/v2/C5603AQFjoPkTy0Lnvg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1593618875069?e=1753315200&v=beta&t=9z3be9Qf2ChDoMSOI6xqcKC3tSaC0k3_fgoH3mdCBxA",
   aboutImage: "https://placehold.co/400x500.png",
 };
 
