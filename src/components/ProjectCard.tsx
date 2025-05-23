@@ -25,7 +25,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </CardHeader>
       <CardContent className="p-6 flex-grow flex flex-col">
         <CardTitle className="text-xl mb-2 text-primary">{project.title}</CardTitle>
-        <CardDescription className="text-muted-foreground mb-4 text-sm flex-grow">{project.description}</CardDescription>
+        <CardDescription className="text-muted-foreground mb-4 text-sm flex-grow text-justify">{project.description}</CardDescription>
         <div className="flex flex-wrap gap-2 mt-auto">
           {project.tags.map((tag) => (
             <Badge key={tag} variant="secondary" className="bg-primary/10 text-primary hover:bg-primary/20">
