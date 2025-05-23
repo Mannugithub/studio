@@ -4,16 +4,12 @@ import { userProfile } from "@/lib/data";
 import { ArrowDown } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatedEarth } from "@/components/AnimatedEarth"; // Added import
 
 export function HeroSection() {
   return (
     <section id="hero" className="relative w-full h-[calc(100vh-4rem)] flex items-center justify-center bg-gradient-to-br from-primary/5 via-background to-background overflow-hidden">
       <div className="absolute inset-0 opacity-20" style={{backgroundImage: 'radial-gradient(circle, hsl(var(--primary) / 0.1) 0.5px, transparent 0.5px)', backgroundSize: '20px 20px'}}></div>
       <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
-        <div className="mb-8"> {/* Added margin for spacing */}
-          <AnimatedEarth />
-        </div>
         <div className="mb-6">
           <Image 
             src={userProfile.profileImage}
