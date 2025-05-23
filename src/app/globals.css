@@ -32,7 +32,7 @@
     --input: 60 20% 92%; /* Input background slightly different from main bg */
     --ring: 195 37% 43%; /* Ring color using primary */
 
-    --radius: 0.5rem;
+    --radius: 0rem; /* Updated from 0.5rem */
 
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
@@ -69,6 +69,8 @@
     --border: 220 15% 25%;
     --input: 220 15% 25%;
     --ring: 195 37% 53%;
+
+    /* --radius is inherited from :root, no need to repeat unless different for dark mode */
 
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
