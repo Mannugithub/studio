@@ -21,7 +21,7 @@ export function AboutSection() {
           </div>
           <div className="md:col-span-3">
             <CardContent className="p-6 md:p-10 flex flex-col justify-center h-full">
-              <p className="text-lg md:text-xl text-foreground leading-relaxed mb-8">
+              <p className="text-lg md:text-xl text-foreground leading-relaxed mb-8 text-justify">
                 {userProfile.bio}
               </p>
               <div className="space-y-4">
