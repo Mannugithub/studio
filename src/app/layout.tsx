@@ -8,8 +8,8 @@ const geistSans = GeistSans; // Use the direct import
 const geistMono = GeistMono; // Use the direct import
 
 export const metadata: Metadata = {
-  title: 'PortfolioPilot - Your Professional Portfolio',
-  description: 'Showcase your skills, experience, and projects with PortfolioPilot.',
+  title: 'Nakshebaaz Portfolio - Your Professional Portfolio',
+  description: 'Showcase your skills, experience, and projects with Nakshebaaz Portfolio.',
 };
 
 export const viewport: Viewport = {
