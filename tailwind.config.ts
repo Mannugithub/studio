@@ -83,13 +83,24 @@ export default {
   				to: {
   					height: '0'
   				}
-  			}
+  			},
+        'drop-in': {
+          'from': {
+            opacity: '0',
+            transform: 'translateY(-10px)'
+          },
+          'to': {
+            opacity: '1',
+            transform: 'translateY(0)'
+          }
+        }
   			// Default 'spin' keyframes are provided by Tailwind, so no need to redefine here
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
   			'accordion-up': 'accordion-up 0.2s ease-out',
   			'spin-slow': 'spin 20s linear infinite', // Added slow spin animation
+        'drop-in': 'drop-in 0.6s ease-out both',
   		}
   	}
   },

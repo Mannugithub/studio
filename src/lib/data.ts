@@ -1,6 +1,7 @@
 
 import React, { type ReactNode } from 'react';
-import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, Globe } from 'lucide-react';
+import { Briefcase, Code2, Database, GraduationCap, Palette, Brain, Settings, Globe, MapIcon, Server } from 'lucide-react';
+import Script from 'next/script';
 
 export interface ExperienceItem {
   id: string;
@@ -138,12 +139,12 @@ export const educations: EducationItem[] = [
 
 export const skills: SkillItem[] = [
   { id: 'skill1', name: 'ArcGIS Desktop/Arcgis Pro', icon: React.createElement(Globe, { className: "h-8 w-8 text-primary" }), level: 95 },
-  { id: 'skill2', name: 'QGIS', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 95 },
-  { id: 'skill3', name: 'Erdas Imagine', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 90 },
+  { id: 'skill2', name: 'QGIS', icon: React.createElement(Globe, { className: "h-8 w-8 text-primary" }), level: 95 },
+  { id: 'skill3', name: 'Erdas Imagine', icon: React.createElement(MapIcon, { className: "h-8 w-8 text-primary" }), level: 90 },
   { id: 'skill4', name: 'Python (Pandas/Geopandas, Rasterio, Shapely)', icon: React.createElement(Code2, { className: "h-8 w-8 text-primary" }), level: 80 },
   { id: 'skill5', name: 'SQL & NoSQL (PostgreSQL, MongoDB)', icon: React.createElement(Database, { className: "h-8 w-8 text-primary" }), level: 70 },
-  { id: 'skill6', name: 'Google Earth Engine (TensorFlow, PyTorch)', icon: React.createElement(Brain, { className: "h-8 w-8 text-primary" }), level: 90 },
-  { id: 'skill7', name: 'PostGIS, Geoserver', icon: React.createElement(Palette, { className: "h-8 w-8 text-primary" }), level: 70 },
+  { id: 'skill6', name: 'Google Earth Engine', icon: React.createElement(Script, { className: "h-8 w-8 text-primary" }), level: 90 },
+  { id: 'skill7', name: 'PostGIS, Geoserver', icon: React.createElement(Server, { className: "h-8 w-8 text-primary" }), level: 70 },
   { id: 'skill8', name: 'Openlayers, Geoserver', icon: React.createElement(Settings, { className: "h-8 w-8 text-primary" }), level: 70 },
 ];
 
